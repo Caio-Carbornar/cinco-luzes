@@ -2,7 +2,7 @@
 
 O nome vem das cinco luzes que se apagam na largada de uma corrida de F1.
 
-**No ar:** <https://caio-carbornar.github.io/cinco-luzes/>
+**No ar:** <https://cinco-luzes.vercel.app>
 
 Site com as estatísticas de cada sessão de F1 desde 2023 (treino, quali, sprint ou corrida), com foco nos pilotos que
 você escolher. Os dados vêm da [API OpenF1](https://openf1.org), direto no navegador, sem servidor.

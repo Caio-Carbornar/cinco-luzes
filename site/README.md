@@ -15,8 +15,8 @@ npm run dev
 
 ## Publicar
 
-O site vai para o GitHub Pages sozinho: cada envio para a `main` roda os testes, gera a `dist` e publica
-([`publicar.yml`](../.github/workflows/publicar.yml)). Para publicar em outro lugar:
+O site vai para a Vercel sozinho: cada envio para a `main` roda os testes, gera a `dist` e publica
+([`vercel.json`](vercel.json)). Para publicar em outro lugar:
 
 ```bash
 npm run build
@@ -26,8 +26,7 @@ O site pronto fica em `site/dist`. É essa pasta que vai para a hospedagem:
 
 - **Netlify:** arraste a pasta `dist` para <https://app.netlify.com/drop>.
 - **Cloudflare Pages:** crie um projeto com envio direto de arquivos e mande a pasta `dist`.
-- **GitHub Pages ou Vercel:** ligue o repositório e use `npm run build` como comando, `site` como pasta do projeto e
-  `dist` como pasta de saída.
+- **GitHub Pages:** use um fluxo do GitHub Actions que gere e publique a pasta `site/dist`.
 
 Funciona na raiz de um domínio ou em uma subpasta. Abrir `dist/index.html` com dois cliques não funciona; para ver a
 versão final no computador, use `npm run preview`.
